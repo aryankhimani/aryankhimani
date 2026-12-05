@@ -8,9 +8,9 @@
 
 <img src="./assets/track-record.svg?v=516a6822" width="100%" alt="Track record: TruthLens, Western Founders Network, Mount Sinai, JoeyHelps, Youreka">
 
-<img src="./assets/activity.svg?v=8c71af07" width="100%" alt="My GitHub contributions over the last year">
+<img src="./assets/activity.svg?v=dcd51c5b" width="100%" alt="My GitHub contributions over the last year">
 
-<a href="https://github.com/aryankhimani?tab=repositories"><img src="./assets/repos.svg?v=7b0bb1c9" width="100%" alt="My most recently updated repositories"></a>
+<a href="https://github.com/aryankhimani?tab=repositories"><img src="./assets/repos.svg?v=a64ea694" width="100%" alt="My most recently updated repositories"></a>
 
 <p align="center">
   <code>python · pytorch · tensorflow · opencv · react · fastapi · docker</code>
